@@ -1,0 +1,149 @@
+{
+ "image": {
+  "file_name": "Stone- (141).jpg",
+  "path": "images/Stone- (141).jpg",
+  "width": 512,
+  "height": 512,
+  "view": "axial",
+  "sha256": "8ca91c68fe9cd26bf60890eca0b106edffaf2a320e8e064e4e6583fc255d9660"
+ },
+ "mask": {
+  "file_name": "Stone- (141).png",
+  "path": "masks/Stone- (141).png",
+  "background_value": 0,
+  "stone_value": 255,
+  "stone_area_px": 32
+ },
+ "categories": [
+  {
+   "id": 1,
+   "name": "kidney_stone"
+  }
+ ],
+ "num_stones": 1,
+ "annotations": [
+  {
+   "id": 1,
+   "label": "kidney_stone",
+   "category_id": 1,
+   "shape_type": "polygon",
+   "polygon": [
+    [
+     323.5,
+     298.89
+    ],
+    [
+     322.5,
+     299.08
+    ],
+    [
+     321.5,
+     299.04
+    ],
+    [
+     320.5,
+     298.67
+    ],
+    [
+     320.36,
+     298.5
+    ],
+    [
+     319.5,
+     297.94
+    ],
+    [
+     318.78,
+     297.5
+    ],
+    [
+     318.5,
+     297.22
+    ],
+    [
+     318.03,
+     296.5
+    ],
+    [
+     317.95,
+     295.5
+    ],
+    [
+     318.01,
+     294.5
+    ],
+    [
+     318.5,
+     294.0
+    ],
+    [
+     318.94,
+     293.5
+    ],
+    [
+     319.5,
+     292.68
+    ],
+    [
+     320.0,
+     292.5
+    ],
+    [
+     320.5,
+     292.25
+    ],
+    [
+     321.0,
+     292.5
+    ],
+    [
+     321.5,
+     292.68
+    ],
+    [
+     322.5,
+     293.06
+    ],
+    [
+     322.89,
+     293.5
+    ],
+    [
+     323.5,
+     294.27
+    ],
+    [
+     323.69,
+     294.5
+    ],
+    [
+     324.08,
+     295.5
+    ],
+    [
+     324.18,
+     296.5
+    ],
+    [
+     323.95,
+     297.5
+    ],
+    [
+     323.74,
+     298.5
+    ]
+   ],
+   "num_points": 26,
+   "area_px": 32,
+   "polygon_area": 31.24,
+   "centroid": [
+    321.19,
+    295.84
+   ]
+  }
+ ],
+ "conventions": {
+  "polygon": "[x, y] vertices in image pixels, sub-pixel precision; (0, 0) is the outer corner of the top-left pixel, so pixel centres are at +0.5",
+  "mask": "a pixel is stone when its centre lies inside a polygon"
+ }
+}

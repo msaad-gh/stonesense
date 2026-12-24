@@ -1,0 +1,149 @@
+{
+ "image": {
+  "file_name": "Stone- (1331).jpg",
+  "path": "images/Stone- (1331).jpg",
+  "width": 1118,
+  "height": 905,
+  "view": "coronal",
+  "sha256": "699368c241d8b037c08e862aebc211829ab8973f9bdf9106cc6f28c654ec14a2"
+ },
+ "mask": {
+  "file_name": "Stone- (1331).png",
+  "path": "masks/Stone- (1331).png",
+  "background_value": 0,
+  "stone_value": 255,
+  "stone_area_px": 30
+ },
+ "categories": [
+  {
+   "id": 1,
+   "name": "kidney_stone"
+  }
+ ],
+ "num_stones": 1,
+ "annotations": [
+  {
+   "id": 1,
+   "label": "kidney_stone",
+   "category_id": 1,
+   "shape_type": "polygon",
+   "polygon": [
+    [
+     790.5,
+     348.98
+    ],
+    [
+     789.5,
+     349.34
+    ],
+    [
+     788.5,
+     349.37
+    ],
+    [
+     787.5,
+     349.21
+    ],
+    [
+     786.7,
+     348.5
+    ],
+    [
+     786.5,
+     348.33
+    ],
+    [
+     785.64,
+     347.5
+    ],
+    [
+     785.5,
+     347.08
+    ],
+    [
+     785.18,
+     346.5
+    ],
+    [
+     785.5,
+     345.92
+    ],
+    [
+     785.71,
+     345.5
+    ],
+    [
+     786.5,
+     344.79
+    ],
+    [
+     787.11,
+     344.5
+    ],
+    [
+     787.5,
+     344.32
+    ],
+    [
+     788.5,
+     344.13
+    ],
+    [
+     789.5,
+     344.11
+    ],
+    [
+     790.5,
+     344.19
+    ],
+    [
+     791.5,
+     344.32
+    ],
+    [
+     792.0,
+     344.5
+    ],
+    [
+     792.5,
+     344.94
+    ],
+    [
+     793.02,
+     345.5
+    ],
+    [
+     792.76,
+     346.5
+    ],
+    [
+     792.5,
+     346.75
+    ],
+    [
+     792.05,
+     347.5
+    ],
+    [
+     791.5,
+     348.08
+    ],
+    [
+     791.05,
+     348.5
+    ]
+   ],
+   "num_points": 26,
+   "area_px": 30,
+   "polygon_area": 30.05,
+   "centroid": [
+    789.2,
+    346.4
+   ]
+  }
+ ],
+ "conventions": {
+  "polygon": "[x, y] vertices in image pixels, sub-pixel precision; (0, 0) is the outer corner of the top-left pixel, so pixel centres are at +0.5",
+  "mask": "a pixel is stone when its centre lies inside a polygon"
+ }
+}

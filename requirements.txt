@@ -1,0 +1,8 @@
+keras>=3.12
+torch>=2.2
+numpy>=1.26
+pandas>=2.2.2
+opencv-python-headless
+scikit-learn>=1.5
+matplotlib>=3.9
+gradio>=6

@@ -1,0 +1,34 @@
+{
+ "cls_baseline": {
+  "test split": {
+   "n": 90,
+   "accuracy": 0.7666666666666667,
+   "balanced_accuracy": 0.7666666666666666,
+   "sensitivity": 0.8666666666666667,
+   "specificity": 0.6666666666666666,
+   "precision": 0.7222222222222222,
+   "f1": 0.7878787878787878,
+   "auc": 0.7525925925925926,
+   "tp": 39,
+   "tn": 30,
+   "fp": 15,
+   "fn": 6
+  }
+ },
+ "cls_guided_DenseNet121": {
+  "test split": {
+   "n": 90,
+   "accuracy": 0.9888888888888889,
+   "balanced_accuracy": 0.9888888888888889,
+   "sensitivity": 1.0,
+   "specificity": 0.9777777777777777,
+   "precision": 0.9782608695652174,
+   "f1": 0.989010989010989,
+   "auc": 1.0,
+   "tp": 45,
+   "tn": 44,
+   "fp": 1,
+   "fn": 0
+  }
+ }
+}

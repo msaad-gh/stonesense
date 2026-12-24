@@ -1,0 +1,1 @@
+{"cls_run": "cls_guided_DenseNet121", "cls_size": 512, "cls_threshold": 0.35, "cls_curve": ["label_loss", "val_label_loss"], "seg_run": "seg_EfficientNetV2B0", "seg_size": 1024, "seg_threshold": 0.45, "min_heat": 0.2}

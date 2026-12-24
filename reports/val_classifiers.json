@@ -1,0 +1,40 @@
+{
+ "cls_baseline": {
+  "threshold": 0.41000000000000003,
+  "n": 135,
+  "accuracy": 0.5333333333333333,
+  "balanced_accuracy": 0.6166666666666667,
+  "sensitivity": 0.8666666666666667,
+  "specificity": 0.36666666666666664,
+  "precision": 0.40625,
+  "f1": 0.5531914893617021,
+  "auc": 0.6180246913580246,
+  "tp": 39,
+  "tn": 33,
+  "fp": 57,
+  "fn": 6,
+  "stone_recall": 0.8666666666666667,
+  "normal_recall": 0.6,
+  "erased_recall": 0.13333333333333333,
+  "log_loss": 0.645153978539363
+ },
+ "cls_guided_DenseNet121": {
+  "threshold": 0.5,
+  "n": 135,
+  "accuracy": 1.0,
+  "balanced_accuracy": 1.0,
+  "sensitivity": 1.0,
+  "specificity": 1.0,
+  "precision": 1.0,
+  "f1": 1.0,
+  "auc": 1.0,
+  "tp": 45,
+  "tn": 90,
+  "fp": 0,
+  "fn": 0,
+  "stone_recall": 1.0,
+  "normal_recall": 1.0,
+  "erased_recall": 1.0,
+  "log_loss": 0.0843222749692299
+ }
+}

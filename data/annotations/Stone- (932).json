@@ -1,0 +1,189 @@
+{
+ "image": {
+  "file_name": "Stone- (932).jpg",
+  "path": "images/Stone- (932).jpg",
+  "width": 512,
+  "height": 512,
+  "view": "axial",
+  "sha256": "be95587fea8eb610f8fd192eb6cf8e73e52ceff371bce9d24fd35fe3aa9cfb3a"
+ },
+ "mask": {
+  "file_name": "Stone- (932).png",
+  "path": "masks/Stone- (932).png",
+  "background_value": 0,
+  "stone_value": 255,
+  "stone_area_px": 55
+ },
+ "categories": [
+  {
+   "id": 1,
+   "name": "kidney_stone"
+  }
+ ],
+ "num_stones": 1,
+ "annotations": [
+  {
+   "id": 1,
+   "label": "kidney_stone",
+   "category_id": 1,
+   "shape_type": "polygon",
+   "polygon": [
+    [
+     166.5,
+     327.2
+    ],
+    [
+     165.5,
+     327.32
+    ],
+    [
+     164.5,
+     327.1
+    ],
+    [
+     163.77,
+     326.5
+    ],
+    [
+     163.5,
+     326.24
+    ],
+    [
+     162.67,
+     325.5
+    ],
+    [
+     162.5,
+     325.34
+    ],
+    [
+     161.66,
+     324.5
+    ],
+    [
+     161.61,
+     323.5
+    ],
+    [
+     161.92,
+     322.5
+    ],
+    [
+     162.5,
+     322.05
+    ],
+    [
+     163.17,
+     321.5
+    ],
+    [
+     163.5,
+     321.24
+    ],
+    [
+     164.5,
+     320.77
+    ],
+    [
+     164.86,
+     320.5
+    ],
+    [
+     165.5,
+     320.1
+    ],
+    [
+     166.5,
+     319.85
+    ],
+    [
+     167.32,
+     319.5
+    ],
+    [
+     167.5,
+     319.37
+    ],
+    [
+     168.5,
+     319.16
+    ],
+    [
+     169.5,
+     318.98
+    ],
+    [
+     170.5,
+     319.01
+    ],
+    [
+     171.39,
+     319.5
+    ],
+    [
+     171.5,
+     319.61
+    ],
+    [
+     172.1,
+     320.5
+    ],
+    [
+     172.06,
+     321.5
+    ],
+    [
+     171.82,
+     322.5
+    ],
+    [
+     171.5,
+     322.9
+    ],
+    [
+     170.9,
+     323.5
+    ],
+    [
+     170.5,
+     323.81
+    ],
+    [
+     169.59,
+     324.5
+    ],
+    [
+     169.5,
+     324.58
+    ],
+    [
+     168.5,
+     325.14
+    ],
+    [
+     168.04,
+     325.5
+    ],
+    [
+     167.5,
+     326.05
+    ],
+    [
+     167.12,
+     326.5
+    ]
+   ],
+   "num_points": 36,
+   "area_px": 55,
+   "polygon_area": 55.72,
+   "centroid": [
+    166.97,
+    322.81
+   ]
+  }
+ ],
+ "conventions": {
+  "polygon": "[x, y] vertices in image pixels, sub-pixel precision; (0, 0) is the outer corner of the top-left pixel, so pixel centres are at +0.5",
+  "mask": "a pixel is stone when its centre lies inside a polygon"
+ }
+}

@@ -1,0 +1,251 @@
+{
+ "image": {
+  "file_name": "Stone- (608).jpg",
+  "path": "images/Stone- (608).jpg",
+  "width": 749,
+  "height": 605,
+  "view": "coronal",
+  "sha256": "af9abbfdd9b7ec7f15392da83245355cdd32d501b3b5436d82c3ac9fabaac094"
+ },
+ "mask": {
+  "file_name": "Stone- (608).png",
+  "path": "masks/Stone- (608).png",
+  "background_value": 0,
+  "stone_value": 255,
+  "stone_area_px": 29
+ },
+ "categories": [
+  {
+   "id": 1,
+   "name": "kidney_stone"
+  }
+ ],
+ "num_stones": 3,
+ "annotations": [
+  {
+   "id": 1,
+   "label": "kidney_stone",
+   "category_id": 1,
+   "shape_type": "polygon",
+   "polygon": [
+    [
+     452.5,
+     165.75
+    ],
+    [
+     451.5,
+     166.01
+    ],
+    [
+     450.85,
+     165.5
+    ],
+    [
+     450.5,
+     164.81
+    ],
+    [
+     450.37,
+     164.5
+    ],
+    [
+     450.5,
+     164.11
+    ],
+    [
+     450.67,
+     163.5
+    ],
+    [
+     451.5,
+     162.68
+    ],
+    [
+     452.5,
+     162.64
+    ],
+    [
+     453.33,
+     163.5
+    ],
+    [
+     453.38,
+     164.5
+    ],
+    [
+     452.81,
+     165.5
+    ]
+   ],
+   "num_points": 12,
+   "area_px": 7,
+   "polygon_area": 7.44,
+   "centroid": [
+    451.79,
+    164.5
+   ]
+  },
+  {
+   "id": 2,
+   "label": "kidney_stone",
+   "category_id": 1,
+   "shape_type": "polygon",
+   "polygon": [
+    [
+     474.5,
+     176.65
+    ],
+    [
+     473.5,
+     177.06
+    ],
+    [
+     472.5,
+     176.77
+    ],
+    [
+     472.19,
+     176.5
+    ],
+    [
+     471.65,
+     175.5
+    ],
+    [
+     471.5,
+     175.0
+    ],
+    [
+     471.21,
+     174.5
+    ],
+    [
+     470.5,
+     173.73
+    ],
+    [
+     470.34,
+     173.5
+    ],
+    [
+     470.5,
+     173.0
+    ],
+    [
+     471.0,
+     172.5
+    ],
+    [
+     471.5,
+     172.35
+    ],
+    [
+     471.84,
+     172.5
+    ],
+    [
+     472.5,
+     172.9
+    ],
+    [
+     473.5,
+     173.27
+    ],
+    [
+     473.85,
+     173.5
+    ],
+    [
+     474.5,
+     174.01
+    ],
+    [
+     474.8,
+     174.5
+    ],
+    [
+     475.03,
+     175.5
+    ],
+    [
+     474.66,
+     176.5
+    ]
+   ],
+   "num_points": 20,
+   "area_px": 15,
+   "polygon_area": 13.15,
+   "centroid": [
+    472.83,
+    174.7
+   ]
+  },
+  {
+   "id": 3,
+   "label": "kidney_stone",
+   "category_id": 1,
+   "shape_type": "polygon",
+   "polygon": [
+    [
+     479.5,
+     200.97
+    ],
+    [
+     478.5,
+     201.32
+    ],
+    [
+     477.5,
+     200.95
+    ],
+    [
+     477.11,
+     200.5
+    ],
+    [
+     477.05,
+     199.5
+    ],
+    [
+     477.5,
+     198.77
+    ],
+    [
+     477.84,
+     198.5
+    ],
+    [
+     478.5,
+     198.17
+    ],
+    [
+     479.23,
+     198.5
+    ],
+    [
+     479.5,
+     198.69
+    ],
+    [
+     479.93,
+     199.5
+    ],
+    [
+     479.85,
+     200.5
+    ]
+   ],
+   "num_points": 12,
+   "area_px": 7,
+   "polygon_area": 6.76,
+   "centroid": [
+    478.5,
+    199.79
+   ]
+  }
+ ],
+ "conventions": {
+  "polygon": "[x, y] vertices in image pixels, sub-pixel precision; (0, 0) is the outer corner of the top-left pixel, so pixel centres are at +0.5",
+  "mask": "a pixel is stone when its centre lies inside a polygon"
+ }
+}

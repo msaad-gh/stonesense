@@ -1,0 +1,187 @@
+/* Colours and type for the whole application. Change the look here. */
+:root {
+  --desk: #5c1215; --title: #7d161a; --panel: #e6dcda; --sheet: #f4f0ee; --well: #fffefd; --film: #161314;
+  --ink: #3b1517; --text-soft: #5f4a49; --text-disabled: #7a6462; --rule: #a08a88; --rule-light: #d9cbc9;
+  --accent: #a3242a; --accent-dark: #781519; --accent-light: #cf6d70; --mark: #ff5a52;
+  --error: #7a4b00; --error-well: #fff4d6; --on-dark-soft: #e6cfcd; --on-dark-rule: #86706f;
+  --face: #efe7e5; --face-hover: #faf5f4; --bevel-light: #ffffff; --bevel-dark: #bda9a6;
+  --side-column: 23rem;
+  --ss-font: Tahoma, Verdana, 'DejaVu Sans', Geneva, sans-serif;
+}
+
+html { background: var(--desk) !important; color-scheme: light; scroll-padding-bottom: 3.5rem; }
+body { margin: 0; background: var(--desk) !important; }
+
+/* ---------- take Gradio's own spacing, rounding and shadows away ---------- */
+gradio-app { background: var(--desk) !important; }
+.gradio-container.gradio-container { max-width: none !important; min-height: 0; padding: 0 !important; margin: 0 !important;
+  background: var(--desk) !important; color: var(--ink); font-family: var(--ss-font); font-size: 0.9375rem; line-height: 1.5; }
+.gradio-container *, .gradio-container *::before, .gradio-container *::after { box-sizing: border-box; border-radius: 0 !important; }
+.gradio-container :is(.block, .form, .column, .row, .html-container, .prose, .tabitem) { min-width: 0 !important; margin: 0;
+  padding: 0; border: 0; background: none; box-shadow: none; overflow: visible !important; color: inherit; font: inherit; }
+.gradio-container :is(h1, h2, p, ol, ul, li, figure, table, th, td, span, strong) { font-family: inherit; color: inherit; }
+.gradio-container :is(h1, h2, p, ol, ul, figure, table) { margin: 0; }
+.gradio-container :is(p, li, th, td) { font-size: inherit; line-height: inherit; }
+.gradio-container.gradio-container { overflow: visible !important; }
+.gradio-container .main.main { max-width: none !important; margin: 0; padding: 0 !important; }
+.gradio-container .main > .wrap > .contain > .column { gap: 0; }
+.gradio-container .html-container { padding: 0 !important; }
+.gradio-container .block > .wrap.full, .gradio-container .ss-gone, .gradio-container footer { display: none !important; }
+.gradio-container h1 { font-size: 1.375rem; font-weight: 700; line-height: 1.3; }
+.gradio-container a { color: var(--accent-dark); text-decoration: underline; }
+.gradio-container :focus-visible { outline: 2px solid var(--ink) !important; outline-offset: 2px; }
+.ss-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* ---------- window ---------- */
+#ss-window { display: flex; flex-direction: column; flex-wrap: nowrap; gap: 0; max-width: 75rem; min-height: 100vh; margin: 0 auto;
+  background: var(--sheet); }
+#ss-tabs { display: flex; flex: 1; flex-direction: column; gap: 0; }
+.ss-title { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0 1.5rem;
+  padding: 0.5rem 0.875rem; border-bottom: 1px solid var(--ink); background: var(--title); color: var(--well); }
+.ss-name { font-weight: 700; }
+.gradio-container .ss-note { color: var(--on-dark-soft); font-size: 0.875rem; }
+
+/* ---------- property-sheet tabs ---------- */
+#ss-tabs#ss-tabs > .tab-wrapper { height: auto; margin: 0; padding: 0.625rem 0.875rem 0; background: var(--panel); }
+#ss-tabs .tab-container { height: auto; gap: 0; overflow: visible; }
+#ss-tabs .tab-container::after { display: none; }
+#ss-tabs button[role='tab'] { position: relative; height: auto; margin: 0; padding: 0.4375rem 1.125rem; border: 1px solid var(--rule);
+  border-bottom: 0; background: var(--panel); color: var(--ink); font: 400 0.9375rem/1.5 var(--ss-font); }
+#ss-tabs button[role='tab'] + button[role='tab'] { margin-left: -1px; }
+#ss-tabs button[role='tab']:hover { background: var(--face-hover); }
+#ss-tabs button[role='tab']::after { display: none; }
+#ss-tabs button[role='tab'][aria-selected='true'] { z-index: 1; margin-bottom: -1px; padding-bottom: calc(0.4375rem + 1px);
+  border-color: var(--ink); background: var(--sheet); font-weight: 700; }
+#ss-tabs > .tabitem { flex: 1; padding: 1.125rem 0.875rem 1.25rem; border-top: 1px solid var(--ink); }
+
+/* ---------- panels, tables, messages ---------- */
+.ss-panel { min-width: 0; border: 1px solid var(--ink) !important; background: var(--well) !important; }
+.gradio-container .ss-head { margin: 0; padding: 0.375rem 0.75rem; border-bottom: 1px solid var(--ink); background: var(--accent);
+  box-shadow: inset 1px 1px 0 var(--accent-light); color: var(--well); font-size: 0.9375rem; font-weight: 700; line-height: 1.5; }
+.ss-body { padding: 0.75rem; }
+.gradio-container .ss-body > * + * { margin-top: 0.75rem; }
+.gradio-container .ss-table { width: 100%; border: 1px solid var(--rule); border-collapse: collapse; background: var(--well); }
+.gradio-container .ss-table :is(th, td) { padding: 0.375rem 0.625rem; border: 1px solid var(--rule-light); text-align: left;
+  vertical-align: top; overflow-wrap: anywhere; }
+.gradio-container .ss-table tr { background: none; border: 0; }
+.gradio-container .ss-table th { width: 36%; background: var(--sheet); color: var(--text-soft); font-weight: 400; overflow-wrap: normal; }
+.ss-message { padding: 0.625rem 0.75rem; border: 1px solid var(--error); border-left-width: 6px; background: var(--error-well); }
+.gradio-container .ss-message > * + * { margin-top: 0.375rem; }
+.gradio-container .ss-message-title { color: var(--error); font-weight: 700; }
+
+/* ---------- buttons ---------- */
+.gradio-container button.ss-btn { flex: none; width: auto; min-width: 0 !important; min-height: 2.125rem; margin: 0; padding: 0.25rem 1rem;
+  border: 1px solid var(--ink); background: var(--face); color: var(--ink); font: 400 0.9375rem/1.5 var(--ss-font); cursor: pointer;
+  opacity: 1 !important; transform: none; transition: none; box-shadow: inset 1px 1px 0 var(--bevel-light), inset -1px -1px 0 var(--bevel-dark); }
+.gradio-container button.ss-btn:hover { background: var(--face-hover); }
+.gradio-container button.ss-btn:focus { border-color: var(--ink); }
+.gradio-container button.ss-btn:active { box-shadow: inset 1px 1px 0 var(--bevel-dark), inset -1px -1px 0 var(--bevel-light); }
+.gradio-container button.ss-btn.primary { --face: var(--accent); --face-hover: var(--accent-dark); --bevel-light: var(--accent-light);
+  --bevel-dark: var(--accent-dark); color: var(--well); font-weight: 700; }
+.gradio-container button.ss-btn:disabled { border-color: var(--rule); background: var(--panel); color: var(--text-disabled);
+  box-shadow: none; cursor: default; font-weight: 400; }
+
+/* ---------- detection page: one column on small screens ---------- */
+#ss-layout { display: flex; flex-direction: column; flex-wrap: nowrap; align-items: stretch; gap: 1rem; }
+#ss-layout > .column { display: contents; }
+#ss-layout > .column > * { order: 1; width: 100%; }
+#ss-layout > .column > :is(#ss-intro, #ss-disclaimer) { order: -1; }
+.gradio-container .ss-intro > * + * { margin-top: 0.5rem; }
+.ss-intro p { max-width: 68ch; }
+
+/* ---------- CT image ---------- */
+#ss-image, #ss-analysis { gap: 0; }
+#ss-toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; padding: 0.5rem 0.75rem; border-bottom: 1px solid var(--ink);
+  background: var(--sheet); }
+#ss-toolbar > * { flex: none; width: auto; }
+#ss-show { margin-left: auto; }
+#ss-show label { display: flex; align-items: center; gap: 0.5rem; color: var(--ink); font: 400 0.9375rem/1.5 var(--ss-font); cursor: pointer; }
+#ss-show input { appearance: auto; width: 1.125rem; height: 1.125rem; margin: 0; accent-color: var(--accent); box-shadow: none; }
+#ss-image:has(#ss-show input:not(:checked)) .ss-marks { display: none; }
+#ss-file-error .ss-message { margin: 0.75rem; }
+#ss-file-error:has(.ss-message) { border-bottom: 1px solid var(--ink); }
+.ss-film { height: clamp(20rem, 58vh, 36rem); padding: 0.625rem; background: var(--film); color: var(--on-dark-soft); font-size: 0.875rem; }
+.ss-empty { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.25rem; height: 100%; padding: 1rem;
+  border: 1px dashed var(--on-dark-rule); text-align: center; cursor: pointer; }
+.gradio-container .ss-prompt { color: var(--well); font-size: 1.125rem; }
+.ss-figure { display: flex; flex-direction: column; gap: 0.5rem; height: 100%; }
+.ss-readout { display: flex; justify-content: space-between; gap: 1.5rem; white-space: nowrap; }
+.gradio-container .ss-file { min-width: 0; overflow: hidden; color: var(--well); text-overflow: ellipsis; }
+.ss-frame { position: relative; flex: 1; min-height: 0; }
+.gradio-container .ss-frame img { display: block; width: 100%; height: 100%; max-width: none; margin: 0; object-fit: contain; }
+.ss-marks { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.ss-marks image { image-rendering: pixelated; }
+.ss-marks rect { fill: none; stroke: var(--mark); stroke-width: 2px; vector-effect: non-scaling-stroke; }
+.gradio-container .ss-overlay { position: absolute; inset: 0; display: grid; place-items: center; background: rgb(22 19 20 / 0.8);
+  color: var(--well); font-size: 1.125rem; }
+html:not(.ss-dragging) .gradio-container .ss-over, html.ss-dragging .ss-rest, .ss-touch { display: none; }
+html.ss-dragging :is(.ss-empty, .ss-frame) { outline: 2px solid var(--well); outline-offset: -1px; }
+
+/* ---------- analysis and result ---------- */
+.ss-state { min-height: 4.125rem; padding: 0.75rem 0.75rem 0; } /* same height in every state, so the buttons stay put */
+.ss-running, .ss-row { display: flex; justify-content: space-between; gap: 1rem; }
+.gradio-container .ss-running { margin-bottom: 0.375rem; font-variant-numeric: tabular-nums; }
+#ss-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; padding: 0.75rem; }
+.ss-track { height: 1.375rem; padding: 2px; overflow: hidden; border: 1px solid var(--ink); background: var(--well);
+  box-shadow: inset 1px 1px 0 var(--bevel-dark); }
+/* Four 10px blocks with 2px gaps, moved one block at a time. */
+.ss-blocks { width: 100%; height: 100%; animation: ss-advance 2.4s steps(24, end) infinite;
+  background: repeating-linear-gradient(to right, var(--accent) 0 10px, transparent 10px 12px) 0 0 / 48px 100% no-repeat; }
+@keyframes ss-advance { from { transform: translateX(-48px); } to { transform: translateX(100%); } }
+.gradio-container .ss-finding { padding: 0.625rem 0.75rem; border: 2px solid var(--ink); font-size: 1.25rem; font-weight: 700; line-height: 1.3; }
+.gradio-container .ss-positive { background: var(--title); color: var(--well); }
+.gradio-container .ss-quiet { color: var(--text-soft); }
+.ss-gauge { height: 1.125rem; margin-top: 0.25rem; border: 1px solid var(--ink); background: var(--panel); }
+.ss-gauge > div { height: 100%; background: var(--accent); }
+.gradio-container .ss-scale { display: flex; justify-content: space-between; color: var(--text-soft); font-size: 0.8125rem; }
+.ss-scale span { flex: 1; text-align: center; }
+.ss-scale span:first-child { text-align: left; }
+.ss-scale span:last-child { text-align: right; }
+.gradio-container .ss-small { margin-top: 0.25rem; color: var(--text-soft); font-size: 0.875rem; }
+
+/* ---------- text pages ---------- */
+.gradio-container .ss-page h1 { margin-bottom: 0.75rem; }
+.ss-columns, .ss-columns > div { display: grid; align-content: start; gap: 1rem; min-width: 0; }
+.gradio-container .ss-page :is(ol, ul) { max-width: 75ch; padding-left: 1.5rem; }
+.gradio-container .ss-page ol { list-style: decimal; }
+.gradio-container .ss-page ul { list-style: disc; }
+.gradio-container .ss-page li + li { margin-top: 0.375rem; }
+.ss-logo { padding: 0.75rem; background: #fff !important; }
+.gradio-container .ss-logo img { display: block; width: 100%; max-width: 375px; height: auto; margin: 0 auto; }
+
+/* ---------- status bar ---------- */
+#ss-status { position: sticky; bottom: 0; z-index: 2; display: flex; flex-flow: row nowrap; flex: none; gap: 3px; padding: 3px;
+  border-top: 1px solid var(--ink); background: var(--panel); font-size: 0.875rem; }
+#ss-activity { flex: 1; width: auto; }
+#ss-service { flex: none; width: auto; }
+.gradio-container .ss-cell { padding: 0.1875rem 0.625rem; overflow: hidden; border: 1px solid var(--rule); text-overflow: ellipsis; white-space: nowrap; }
+
+/* ---------- screen sizes ---------- */
+@media (min-width: 48rem) {
+  #ss-window { width: calc(100% - 2.5rem); min-height: calc(100vh - 2.5rem); margin-block: 1.25rem; border: 1px solid var(--ink); }
+}
+@media (min-width: 56rem) {
+  #ss-layout { display: grid; grid-template-columns: minmax(0, 1fr) var(--side-column); }
+  #ss-layout > .column { display: grid; align-content: start; gap: 1rem; }
+  .ss-columns { grid-template-columns: minmax(0, 1fr) var(--side-column); }
+}
+@media (max-width: 40rem) {
+  .ss-vacant { height: 13rem; }
+  #ss-status { position: static; flex-direction: column; align-items: stretch; }
+  #ss-status > * { width: 100%; }
+}
+@media (max-width: 30rem) {
+  .gradio-container button.ss-btn, #ss-tabs button[role='tab'] { padding-inline: 0.75rem; }
+}
+@media (pointer: coarse) {
+  .gradio-container button.ss-btn { min-height: 2.75rem; }
+  #ss-tabs button[role='tab'] { padding-block: 0.6875rem; }
+  #ss-tabs button[role='tab'][aria-selected='true'] { padding-bottom: calc(0.6875rem + 1px); }
+}
+@media (hover: none) and (pointer: coarse) { /* files cannot be dragged in on a touch screen */
+  .gradio-container .ss-mouse { display: none; }
+  .ss-touch { display: block; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ss-blocks { background-size: 100% 100%; animation: none; }
+}
