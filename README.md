@@ -1,7 +1,5 @@
 # Kidney CT Image Classification and Segmentation
 
-CLS-411 Artificial Intelligence, BSE-5C, Bahria University Karachi Campus
-
 A classifier labels a kidney CT image as **Normal** or **Stone**. For Stone, a U-Net marks the stone.
 Cyst and Tumor are not included in this version. For education and research only; this is not a medical diagnosis.
 
